@@ -1,0 +1,26 @@
+{
+  "name": "@aismarthub/fp-audit-probe",
+  "version": "1.0.0",
+  "description": "Open-audit client-side browser fingerprint, WebGPU/WebGL parity, CDP Runtime.enable leak, and Web Worker consistency probe by AI Smart Hub.",
+  "main": "fp_audit_probe.js",
+  "keywords": [
+    "antidetect-browser",
+    "browser-fingerprint",
+    "cdp-leak",
+    "rebrowser",
+    "webgpu",
+    "stealth",
+    "playwright",
+    "puppeteer"
+  ],
+  "homepage": "https://aismarthub.site/en/benchmark/antidetect-fingerprint-matrix/",
+  "bugs": {
+    "url": "https://aismarthub.site/en/fixes/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hungdoaismarthub-commits/fp-audit-probe.git"
+  },
+  "author": "AI Smart Hub <support@aismarthub.site> (https://aismarthub.site/)",
+  "license": "MIT"
+}
