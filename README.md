@@ -17,10 +17,14 @@ Lightweight, 100% client-side verification probe for auditing browser fingerprin
 3. WebGL `UNMASKED_RENDERER_WEBGL` vs WebGPU `GPUAdapterInfo` alignment
 4. Main Thread vs Dedicated Web Worker parity (`userAgent`, `hardwareConcurrency`, IANA `timeZone`)
 
-## Reference Benchmark Data
+## Reference Benchmark Data & Multilingual Guides
 
 Download the machine-readable 2026 benchmark dataset (CC-BY-4.0):
+- HuggingFace Dataset Mirror: https://huggingface.co/datasets/AISMARTHUB/browser-architecture-benchmark-2026
 - JSON: `https://aismarthub.site/benchmark/antidetect-benchmark-2026.json`
 - CSV: `https://aismarthub.site/benchmark/antidetect-benchmark-2026.csv`
+- English Architecture & TCO Deep-Dive: [docs/ARCHITECTURE_BENCHMARK_2026_EN.md](docs/ARCHITECTURE_BENCHMARK_2026_EN.md)
+- 简体中文跨境防关联与免ADB群控技术文档: [docs/CN_CROSSBORDER_BENCHMARK_2026_ZH.md](docs/CN_CROSSBORDER_BENCHMARK_2026_ZH.md)
+- White-Label OEM / Bulk Key API: [English](https://aismarthub.site/en/oem/) · [简体中文](https://aismarthub.site/zh/oem/) · [Tiếng Việt](https://aismarthub.site/oem/)
 
 Maintained by [AI Smart Hub](https://aismarthub.site/).
