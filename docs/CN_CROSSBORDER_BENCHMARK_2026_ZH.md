@@ -1,6 +1,6 @@
 # 2026 跨境电商底层 C++ 防关联指纹浏览器与免 ADB 手机群控技术评测（简体中文）
 
-本文档整理自 **AI Smart Hub** (`ASB v1.0.13` 双核 C++ 防关联浏览器 + AutoSmartTool 免 ADB 手机群控方案) 的公开实测架构数据，面向跨境电商团队、代理服务商、手机群控箱工厂及自动化脚本工作室。
+本文档整理自 **AI Smart Hub HQ / AI Smart Automate** (`ASB v1.0.14` 双核 C++ 防关联浏览器 + AutoSmartTool 免 ADB 手机群控方案) 的公开实测架构数据，面向跨境电商团队、代理服务商、手机群控箱工厂及自动化脚本工作室。
 
 ## 一、传统月费工具与 ADB 群控的四大底层风控瓶颈
 
@@ -18,9 +18,12 @@
 
 ## 三、官方中文入口与公开基准数据集
 
-- **AI Smart Browser 防关联浏览器中文版：** https://aismarthub.site/zh/browser/
-- **买断价格与 50 环境免费试用：** https://aismarthub.site/zh/pricing/
-- **免 ADB 手机群控方案：** https://aismarthub.site/zh/phone-farm/
-- **自动化脚本加密 DRM v5：** https://aismarthub.site/zh/tool/
-- **白标 OEM / 代理商批量发卡合作：** https://aismarthub.site/zh/oem/
+- **AI Smart Hub 集团官网：** https://aismarthubhq.com/zh/
+- **AI Smart Browser 防关联浏览器中文版：** https://aismartautomate.com/zh/browser/
+- **买断价格与 50 环境免费试用：** https://aismartautomate.com/zh/pricing/
+- **免 ADB 手机群控方案：** https://aismartautomate.com/zh/phone-farm/
+- **自动化脚本加密 DRM v5：** https://aismartautomate.com/zh/tool/
+- **白标 OEM / 代理商批量发卡合作：** https://aismartautomate.com/zh/oem/
+- **AI Smart Corp 3D 产品广告 TVC：** https://aismartcorp.com/zh/
+- **AI Smart Cinema 0-VRAM 影视工坊：** https://aismartcinema.com/zh/
 - **HuggingFace 公开基准数据集：** https://huggingface.co/datasets/AISMARTHUB/browser-architecture-benchmark-2026
