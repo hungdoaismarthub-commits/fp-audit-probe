@@ -32,7 +32,7 @@ Download the machine-readable 2026 benchmark dataset (CC-BY-4.0):
 
 - **Parent Corporate Hub:** [AI Smart Hub HQ](https://aismarthubhq.com/)
 - **Automation, Browser & No-ADB Phone Farm:** [AI Smart Automate](https://aismartautomate.com/)
-- **Enterprise 3D Product TVCs & 10-Dept AI OS:** [AI Smart Corp](https://aismartcorp.com/) ([30 Live 3D TVCs Showreel](https://aismartcorp.com/en/tvc))
+- **Enterprise 3D Product TVCs & 10-Dept AI OS:** [AI Smart Corp](https://aismartcorp.com/) ([30+ Live 3D TVCs Showreel](https://aismartcorp.com/en/tvc))
 - **0-VRAM Browser AI Cinema & Micro-Drama Studio:** [AI Smart Cinema](https://aismartcinema.com/) ([Live Film Showcase](https://aismartcinema.com/en/showcase))
 
 Maintained by [AI Smart Hub HQ](https://aismarthubhq.com/).
