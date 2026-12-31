@@ -1,5 +1,5 @@
 {
-  "name": "@aismarthub/fp-audit-probe",
+  "name": "aismarthub-fp-audit-probe",
   "version": "1.0.2",
   "description": "Open-audit client-side browser fingerprint, WebGPU/WebGL parity, CDP Runtime.enable leak, and Web Worker consistency probe by AI Smart Hub (aismarthub / aismartautomate).",
   "main": "fp_audit_probe.js",
