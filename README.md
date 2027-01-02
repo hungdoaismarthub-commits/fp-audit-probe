@@ -25,6 +25,7 @@ Download the machine-readable 2026 benchmark dataset (CC-BY-4.0):
 - HuggingFace Dataset Mirror: https://huggingface.co/datasets/AISMARTHUB/browser-architecture-benchmark-2026
 - JSON: `https://aismartautomate.com/benchmark/antidetect-benchmark-2026.json`
 - CSV: `https://aismartautomate.com/benchmark/antidetect-benchmark-2026.csv`
+- 2027 Isolation, WebGPU Parity & Multi-Domain Report: [docs/BENCHMARK_2027_REPORT.md](docs/BENCHMARK_2027_REPORT.md)
 - English Architecture & TCO Deep-Dive: [docs/ARCHITECTURE_BENCHMARK_2026_EN.md](docs/ARCHITECTURE_BENCHMARK_2026_EN.md)
 - 简体中文跨境防关联与免ADB群控技术文档: [docs/CN_CROSSBORDER_BENCHMARK_2026_ZH.md](docs/CN_CROSSBORDER_BENCHMARK_2026_ZH.md)
 - White-Label OEM / Bulk Key API: [English](https://aismartautomate.com/en/oem/) · [简体中文](https://aismartautomate.com/zh/oem/) · [Tiếng Việt](https://aismartautomate.com/oem/)
